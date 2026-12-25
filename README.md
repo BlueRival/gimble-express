@@ -1,12 +1,24 @@
 # @gimble/express
 
+<img src="https://bluerival.com/oss/gimble/_assets/_mascot/icon_center_300.png" alt="The gimble gibbon" width="180" align="right">
+
+[![Release](https://github.com/BlueRival/gimble-express/actions/workflows/release.yml/badge.svg)](https://github.com/BlueRival/gimble-express/actions/workflows/release.yml)
+[![codecov](https://codecov.io/gh/BlueRival/gimble-express/branch/main/graph/badge.svg)](https://codecov.io/gh/BlueRival/gimble-express)
+[![Quality Gate Status](https://sonarqube.us/api/project_badges/measure?project=BlueRival_gimble-express&metric=alert_status)](https://sonarqube.us/summary/new_code?id=BlueRival_gimble-express)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/BlueRival/gimble-express/badge)](https://scorecard.dev/viewer/?uri=github.com/BlueRival/gimble-express)
+[![Socket Badge](https://badge.socket.dev/npm/package/@gimble/express)](https://badge.socket.dev/npm/package/@gimble/express)
+
+**Serves the sign-in routes of [gimble](https://github.com/BlueRival/gimble) in an Express 5 application.**
+
+[Documentation](https://bluerival.com/oss/gimble/express) &middot; [Change log](https://github.com/BlueRival/gimble-express/blob/main/CHANGELOG.md)
+
 Serves the sign-in routes of Gimble in an [Express](https://expressjs.com) 5 application. Gimble puts one interface in
 front of many CRM systems. Its `createApp` holds the routes that link a CRM account; this package connects them to
 Express and decides nothing itself.
 
 ## Status
 
-In development and not published.
+An early preview, at version 0.0.x: its interface will change.
 
 ## Setup
 
