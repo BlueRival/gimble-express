@@ -1,5 +1,9 @@
 # Change log
 
+## 0.0.2 - 2026-12-26
+
+- Internal: a lint rule that no longer applies is gone.
+
 ## 0.0.1 - 2026-12-25
 
 - Added: `routes`, which serves the sign-in routes of gimble in an Express 5 application.
