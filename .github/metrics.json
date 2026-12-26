@@ -1,0 +1,36 @@
+{
+  "coverage": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "tests": 56,
+  "testSeconds": 0.1,
+  "lintWarnings": 0,
+  "vulnerabilities": 0,
+  "size": {
+    "bytes": 17214,
+    "ceiling": 226525,
+    "comparables": [
+      {
+        "name": "@auth/express",
+        "version": "0.12.3",
+        "bytes": 85092,
+        "why": "Sign-in routes for Express."
+      },
+      {
+        "name": "express-openid-connect",
+        "version": "3.4.1",
+        "bytes": 182534,
+        "why": "Sign-in middleware for Express."
+      },
+      {
+        "name": "grant",
+        "version": "5.4.24",
+        "bytes": 181220,
+        "why": "OAuth routes for Express and other frameworks."
+      }
+    ]
+  }
+}
