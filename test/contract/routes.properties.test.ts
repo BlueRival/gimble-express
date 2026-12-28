@@ -1,14 +1,14 @@
 import { once } from 'node:events';
 import { createServer, request as send, type Server } from 'node:http';
 import { buffer } from 'node:stream/consumers';
-import type { App, Caller } from '@gimble/server/app';
+import type { Caller, Server as Gimble } from '@gimble/server';
 import express from 'express';
 import * as fc from 'fast-check';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import { routes } from '../../src/index.js';
 
-const caller: Caller = { user: 'user-1', owner: 'customer-1' };
-const handle = vi.fn<App['handle']>(async (request) => new Response(await request.arrayBuffer()));
+const caller: Caller = { user: 'user-1', group: 'customer-1' };
+const handle = vi.fn<Gimble['handle']>(async (request) => new Response(await request.arrayBuffer()));
 let server: Server;
 
 beforeAll(async () => {

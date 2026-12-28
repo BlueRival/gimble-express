@@ -1,7 +1,6 @@
 // Written from https://expressjs.com/en/5x/api.html (Request, Response, middleware) and
 // https://nodejs.org/api/http.html#class-httpincomingmessage.
-import { UsageError } from '@gimble/server';
-import type { App, Caller } from '@gimble/server/app';
+import { type Caller, type Server, UsageError } from '@gimble/server';
 import type { Request as ExpressRequest, RequestHandler, Response as ExpressResponse } from 'express';
 
 /** Says who is signed in to the application, or undefined for nobody. */
@@ -33,11 +32,11 @@ async function send(answer: Response, response: ExpressResponse): Promise<void> 
 }
 
 /**
- * The routes of `createApp`, to mount at the path of its `publicUrl`. Add them before `express.json()` and other body
- * parsers. An error goes to the error handler of the server.
+ * The routes of `createServer`, to mount at the path of its `publicUrl`. Add them before `express.json()` and other
+ * body parsers. An error goes to the error handler of the application.
  */
-export function routes(app: Pick<App, 'handle'>, findCaller: FindCaller): RequestHandler {
+export function routes(server: Pick<Server, 'handle'>, findCaller: FindCaller): RequestHandler {
   return async (request, response) => {
-    await send(await app.handle(toRequest(request), await findCaller(request)), response);
+    await send(await server.handle(toRequest(request), await findCaller(request)), response);
   };
 }

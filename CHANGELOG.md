@@ -1,5 +1,9 @@
 # Change log
 
+## 0.0.5 - 2026-12-28
+
+- Changed: works with `createServer` of `@gimble/server` 0.0.196 or newer. The function that finds the caller gives `{ user, group }`.
+
 ## 0.0.4 - 2026-12-27
 
 - Internal: coverage has a floor of 90 percent of each kind, and the number of tests is no longer recorded.
