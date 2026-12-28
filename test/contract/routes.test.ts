@@ -1,12 +1,12 @@
 import { once } from 'node:events';
 import { createServer, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
-import type { App, Caller } from '@gimble/server/app';
+import type { Caller, Server as Gimble } from '@gimble/server';
 import express, { type Express } from 'express';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { routes } from '../../src/index.js';
 
-const caller: Caller = { user: 'user-1', owner: 'customer-1' };
+const caller: Caller = { user: 'user-1', group: 'customer-1' };
 const open: Server[] = [];
 
 /** Starts a server on a free port of this computer. Gives its address. */
@@ -27,7 +27,7 @@ afterEach(() => {
 
 /** An app that answers with what it was given. */
 function echo() {
-  const handle = vi.fn<App['handle']>(async (request, who) =>
+  const handle = vi.fn<Gimble['handle']>(async (request, who) =>
     Response.json({
       method: request.method,
       url: request.url,
