@@ -23,7 +23,7 @@ An early preview, at version 0.0.x: its interface will change.
 ## Setup
 
 ```sh
-npm install @gimble/server @gimble/express express
+npm install @gimble/core @gimble/express express
 ```
 
 ```ts

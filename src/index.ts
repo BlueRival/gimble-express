@@ -1,6 +1,6 @@
 // Written from https://expressjs.com/en/5x/api.html (Request, Response, middleware) and
 // https://nodejs.org/api/http.html#class-httpincomingmessage.
-import { type Caller, type Server, UsageError } from '@gimble/server';
+import { type Caller, type Server, UsageError } from '@gimble/core';
 import type { Request as ExpressRequest, RequestHandler, Response as ExpressResponse } from 'express';
 
 /** Says who is signed in to the application, or undefined for nobody. */
