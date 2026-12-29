@@ -16,10 +16,6 @@ Serves the sign-in routes of Gimble in an [Express](https://expressjs.com) 5 app
 front of many CRM systems. Its `createServer` holds the routes that link a CRM account; this package connects them to
 Express and decides nothing itself.
 
-## Status
-
-An early preview, at version 0.0.x: its interface will change.
-
 ## Setup
 
 ```sh
