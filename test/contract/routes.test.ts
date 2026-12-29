@@ -1,7 +1,7 @@
 import { once } from 'node:events';
 import { createServer, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
-import type { Caller, Server as Gimble } from '@gimble/server';
+import type { Caller, Server as Gimble } from '@gimble/core';
 import express, { type Express } from 'express';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { routes } from '../../src/index.js';

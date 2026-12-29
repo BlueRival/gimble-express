@@ -1,7 +1,7 @@
 import { once } from 'node:events';
 import { createServer, request as send, type Server } from 'node:http';
 import { buffer } from 'node:stream/consumers';
-import type { Caller, Server as Gimble } from '@gimble/server';
+import type { Caller, Server as Gimble } from '@gimble/core';
 import express from 'express';
 import * as fc from 'fast-check';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
