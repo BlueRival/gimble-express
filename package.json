@@ -1,6 +1,6 @@
 {
   "name": "@gimble/express",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "type": "module",
   "description": "Serves the sign-in routes of Gimble in an Express application.",
   "homepage": "https://bluerival.com/oss/gimble/express",
