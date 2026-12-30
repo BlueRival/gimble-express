@@ -1,6 +1,6 @@
 {
   "name": "@gimble/express",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "type": "module",
   "description": "Serves the pages for signing in to a CRM from an Express application, for gimble.",
   "homepage": "https://bluerival.com/oss/gimble/express",
@@ -11,7 +11,7 @@
   "bugs": {
     "url": "https://github.com/BlueRival/gimble-express/issues"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "BlueRival Software",
   "main": "./dist/cjs/index.js",
   "types": "./dist/cjs/index.d.ts",
@@ -31,7 +31,8 @@
     "dist",
     "src",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE"
   ],
   "sideEffects": false,
   "engines": {
