@@ -1,6 +1,6 @@
 {
   "name": "@gimble/express",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "type": "module",
   "description": "Serves the pages for signing in to a CRM from an Express application, for gimble.",
   "homepage": "https://bluerival.com/oss/gimble/express",
