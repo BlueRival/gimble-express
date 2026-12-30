@@ -1,5 +1,9 @@
 # Change log
 
+## 0.0.8 - 2026-12-30
+
+- Breaking: `ExpressTransport` replaces the earlier exports, and needs `@gimble/core` 0.0.208 or later.
+
 ## 0.0.7 - 2026-12-29
 
 - README: the section "Status" is gone.

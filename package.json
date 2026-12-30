@@ -1,8 +1,8 @@
 {
   "name": "@gimble/express",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "type": "module",
-  "description": "Serves the sign-in routes of Gimble in an Express application.",
+  "description": "Serves the pages for signing in to a CRM from an Express application, for gimble.",
   "homepage": "https://bluerival.com/oss/gimble/express",
   "repository": {
     "type": "git",
@@ -51,7 +51,7 @@
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "peerDependencies": {
-    "@gimble/core": ">=0.0.204 <0.1.0",
+    "@gimble/core": ">=0.0.208 <0.1.0",
     "@types/express": "^5.0.0",
     "express": "^5.0.0"
   },
@@ -65,7 +65,7 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.6",
-    "@gimble/core": "0.0.204",
+    "@gimble/core": "0.0.208",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",

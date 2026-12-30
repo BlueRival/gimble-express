@@ -1,13 +1,14 @@
 # gimble-express
 
-A package of gimble, published to npm as `@gimble/express`. It connects the routes of `createServer` to an Express 5 application and decides nothing itself. The core is
+A package of gimble, published to npm as `@gimble/express`. It is the transport of `createCore` for Express 5: it adds the routes for signing in, and
+decides nothing itself. The core is
 https://github.com/BlueRival/gimble, and the rules in its AGENTS.md hold here too.
 
 ## Rules
 
-- The body of a request is passed on unread, because a CRM signs its bytes.
-- Every rule about who may do what, what is encrypted and when something ends is the work of `createServer` in the core:
-  https://github.com/BlueRival/gimble/blob/main/.agents/architecture.md, section 10.
+- The package implements `Transport`: it alone knows addresses and requests, and nothing of CRMs and storages.
+- Every rule about who may finish a sign-in, and when it ends, is the work of the core:
+  https://github.com/BlueRival/gimble/blob/main/.agents/architecture.md, section 9.2.
 - Never guess a specific of Express: read its documentation first. The source names the pages it was written from.
 - No secrets or data of real people in code or tests.
 - The major and minor version are those of the core that the package works with.
