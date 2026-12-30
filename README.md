@@ -48,12 +48,12 @@ await core.start();
 [The README of gimble](https://github.com/BlueRival/gimble/blob/main/README.md#createcore) says what the other settings
 are, and how a sign-in starts.
 
-| Option      | What it is                                                                                                                                                      |
-| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `app`       | The Express application, or a `Router` of it.                                                                                                                   |
-| `publicUrl` | The address of the routes as a browser sees it. It has no query.                                                                                                |
-| `subpath`   | The path of the routes in `app`. `null` means the path of `publicUrl`. Give it when a proxy changes the path, or when `app` is a router that is mounted at one. |
-| `userId`    | Says who sends a request: a text or a number, or `undefined` when nobody is signed in. It can be async.                                                         |
+| Option      | What it is                                                                                                                                                                    |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `app`       | The Express application, or a `Router` of it.                                                                                                                                 |
+| `publicUrl` | The address of the routes as a browser sees it. It has no query.                                                                                                              |
+| `subpath`   | The path of the routes in `app`. `null`, the default, means the path of `publicUrl`. Give it when a proxy changes the path, or when `app` is a router that is mounted at one. |
+| `userId`    | Says who sends a request: a text or a number, or `undefined` when nobody is signed in. It can be async.                                                                       |
 
 - `core.start()` adds the routes. Call it after the middleware that `userId` needs, such as the session, and before a
   route that answers every address, such as a page for "not found".

@@ -14,7 +14,10 @@ function publicAddress(text: string): URL {
 }
 
 /** What browsers and CRMs call the routes, and the path at which the application gets them. */
-export function addressesOf({ publicUrl, subpath }: Pick<TransportOptions<never, never>, 'publicUrl' | 'subpath'>) {
+export function addressesOf({
+  publicUrl,
+  subpath = null,
+}: Pick<TransportOptions<never, never>, 'publicUrl' | 'subpath'>) {
   const { origin, pathname } = publicAddress(publicUrl);
   if (subpath !== null && subpath !== '' && !subpath.startsWith('/')) {
     throw new UsageError('Start subpath with a slash, such as /crm. Use null when the path is the one of publicUrl.');
